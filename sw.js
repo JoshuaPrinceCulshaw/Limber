@@ -1,5 +1,5 @@
 /* Limber service worker: keeps the app working offline. It never touches your data, which lives in IndexedDB. */
-const VERSION = 'limber-3.0.0';
+const VERSION = 'limber-3.1.0';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
