@@ -1,13 +1,13 @@
 {
   "name": "Limber",
   "short_name": "Limber",
-  "description": "Daily stretches, bodyweight strength and sport warm-ups, private to this phone.",
+  "description": "Morning workouts you choose, stretches, strength and sport warm-ups, private to this phone.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#edf0eb",
-  "theme_color": "#2d5b8a",
+  "background_color": "#F4ECDD",
+  "theme_color": "#C24E22",
   "lang": "en-GB",
   "icons": [
     {
